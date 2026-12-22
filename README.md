@@ -1,3 +1,20 @@
+# ITIVENT - Event & Job Fair Management Platform (Backend API)
+
+> Forked from the official team capstone repository: [`ITI-Event-Mangment-Porject/Backend`](https://github.com/ITI-Event-Mangment-Porject/Backend) (ITI 9-Month Open-Source Applications Development PTP, Intake 45 - Mansoura Branch).
+
+## My Role & Verified Backend Contributions (`@NadaEhab00`)
+
+- **Role:** Backend Developer (7-developer capstone team)
+- **Verified Commit History:** [19 commits by `@NadaEhab00` on `dev`](https://github.com/ITI-Event-Mangment-Porject/Backend/commits/dev?author=NadaEhab00)
+- **Key Modules & Features Authored:**
+  - **Real-Time Notification Service:** `app/Http/Controllers/NotificationController.php`, `app/Services/FirestoreService.php` (**Firebase Cloud Firestore**), and `app/Policies/NotificationPolicy.php` (paginated listing, mark-as-read, delete, admin-only broadcasts).
+  - **Asynchronous Bulk Messaging:** `app/Http/Controllers/BulkMessageController.php`, `app/Jobs/SendBulkMessages.php` (`ShouldQueue`), and `app/Policies/BulkMessagePolicy.php` (role-targeted queued dispatch, duplicate-send guard, `sent_count` / `failed_count` counters, and `Log::error` failure tracking).
+  - **Configurable Event Feedback API:** `app/Http/Controllers/FeedbackController.php` (JSON `form_config` schemas, HTTP `409` active-form conflict checks, structured `422` validation via `BaseApiController`).
+  - **Analytics & Excel Reporting:** `app/Http/Controllers/AnalyticsController.php` and `app/Exports/EventAnalyticsExport.php` (`.xlsx` downloads via `Maatwebsite\Excel` aggregating registrations, check-ins, company participation, interviews, and ratings).
+  - **Collaborative Integration:** Job fair participation workflows, route integration (`routes/api.php`), Postman testing, and Git feature-branch PR collaboration.
+
+---
+
 # Laravel Backend Project
 
 This is a ITI Event Laravel backend project setup with various configurations for authentication, caching, database, and more.
